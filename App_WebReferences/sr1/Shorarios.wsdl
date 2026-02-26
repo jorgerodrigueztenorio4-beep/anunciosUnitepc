@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="horarios_florida2">
+        <s:complexType />
+      </s:element>
+      <s:element name="horarios_florida2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="horarios_florida2Result">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="horarios_florida_anfiteatro">
+        <s:complexType />
+      </s:element>
+      <s:element name="horarios_florida_anfiteatroResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="horarios_florida_anfiteatroResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="mensajes_florida">
+        <s:complexType />
+      </s:element>
+      <s:element name="mensajes_floridaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="mensajes_floridaResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="mensajes_florida_anfiteatro">
+        <s:complexType />
+      </s:element>
+      <s:element name="mensajes_florida_anfiteatroResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="mensajes_florida_anfiteatroResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="horarios_florida2SoapIn">
+    <wsdl:part name="parameters" element="tns:horarios_florida2" />
+  </wsdl:message>
+  <wsdl:message name="horarios_florida2SoapOut">
+    <wsdl:part name="parameters" element="tns:horarios_florida2Response" />
+  </wsdl:message>
+  <wsdl:message name="horarios_florida_anfiteatroSoapIn">
+    <wsdl:part name="parameters" element="tns:horarios_florida_anfiteatro" />
+  </wsdl:message>
+  <wsdl:message name="horarios_florida_anfiteatroSoapOut">
+    <wsdl:part name="parameters" element="tns:horarios_florida_anfiteatroResponse" />
+  </wsdl:message>
+  <wsdl:message name="mensajes_floridaSoapIn">
+    <wsdl:part name="parameters" element="tns:mensajes_florida" />
+  </wsdl:message>
+  <wsdl:message name="mensajes_floridaSoapOut">
+    <wsdl:part name="parameters" element="tns:mensajes_floridaResponse" />
+  </wsdl:message>
+  <wsdl:message name="mensajes_florida_anfiteatroSoapIn">
+    <wsdl:part name="parameters" element="tns:mensajes_florida_anfiteatro" />
+  </wsdl:message>
+  <wsdl:message name="mensajes_florida_anfiteatroSoapOut">
+    <wsdl:part name="parameters" element="tns:mensajes_florida_anfiteatroResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ShorariosSoap">
+    <wsdl:operation name="horarios_florida2">
+      <wsdl:input message="tns:horarios_florida2SoapIn" />
+      <wsdl:output message="tns:horarios_florida2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="horarios_florida_anfiteatro">
+      <wsdl:input message="tns:horarios_florida_anfiteatroSoapIn" />
+      <wsdl:output message="tns:horarios_florida_anfiteatroSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="mensajes_florida">
+      <wsdl:input message="tns:mensajes_floridaSoapIn" />
+      <wsdl:output message="tns:mensajes_floridaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="mensajes_florida_anfiteatro">
+      <wsdl:input message="tns:mensajes_florida_anfiteatroSoapIn" />
+      <wsdl:output message="tns:mensajes_florida_anfiteatroSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ShorariosSoap" type="tns:ShorariosSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="horarios_florida2">
+      <soap:operation soapAction="http://tempuri.org/horarios_florida2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="horarios_florida_anfiteatro">
+      <soap:operation soapAction="http://tempuri.org/horarios_florida_anfiteatro" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="mensajes_florida">
+      <soap:operation soapAction="http://tempuri.org/mensajes_florida" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="mensajes_florida_anfiteatro">
+      <soap:operation soapAction="http://tempuri.org/mensajes_florida_anfiteatro" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ShorariosSoap12" type="tns:ShorariosSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="horarios_florida2">
+      <soap12:operation soapAction="http://tempuri.org/horarios_florida2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="horarios_florida_anfiteatro">
+      <soap12:operation soapAction="http://tempuri.org/horarios_florida_anfiteatro" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="mensajes_florida">
+      <soap12:operation soapAction="http://tempuri.org/mensajes_florida" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="mensajes_florida_anfiteatro">
+      <soap12:operation soapAction="http://tempuri.org/mensajes_florida_anfiteatro" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Shorarios">
+    <wsdl:port name="ShorariosSoap" binding="tns:ShorariosSoap">
+      <soap:address location="http://192.168.50.13:9193/Shorarios.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ShorariosSoap12" binding="tns:ShorariosSoap12">
+      <soap12:address location="http://192.168.50.13:9193/Shorarios.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

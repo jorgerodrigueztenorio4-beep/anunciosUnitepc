@@ -1,0 +1,15 @@
+﻿.uno {
+    position: fixed;
+    //justify-content: space-beetween;
+    //flex-wrap: wrap;
+}
+
+#borde1{
+    border-radius: 25px;
+    background-color: ;
+    border: 20px solid blueviolet;
+    padding: 20px;
+    width:800px;
+    height: 200px;
+
+}

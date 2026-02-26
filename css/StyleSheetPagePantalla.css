@@ -1,0 +1,42 @@
+﻿body {
+}
+
+
+img {
+    border-radius: 15px;
+}
+
+
+.logo {
+    background-color: white;
+}
+
+.titulo {
+    color: white !important;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.image-container {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.5); /* Fondo blanco con 50% de transparencia */
+    padding: 15px; /* Ajusta el espacio alrededor de la imagen */
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+
+    .image-container img {
+        height: 100px;
+        display: block;
+        width: 100%; /* Ajustar el tamaño */
+    }
+
+.gridview-custom {
+    background-color: rgba(0, 0, 0, 0.5); /* Negro con 50% de transparencia */
+    color: white; /* Color del texto */
+    border-radius: 10px; /* Bordes redondeados */
+    padding: 10px;
+}
